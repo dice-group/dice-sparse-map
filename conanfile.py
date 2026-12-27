@@ -26,7 +26,7 @@ class Recipe(ConanFile):
     def requirements(self):
         self.requires("dice-hash/0.6.0", transitive_headers=True)
         if self.options.with_test_deps:
-            self.test_requires("boost/1.91.0")
+            self.test_requires("boost/1.93.0")
             self.test_requires("dice-template-library/2.9.0")
             self.test_requires("doctest/2.4.12")
             self.test_requires("nanobench/4.3.11")
